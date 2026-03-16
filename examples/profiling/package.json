@@ -7,7 +7,7 @@
     "test": "vitest"
   },
   "devDependencies": {
-    "vite": "latest",
+    "vite": "8.0.0",
     "vitest": "latest"
   }
 }
