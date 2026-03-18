@@ -34,7 +34,7 @@
     "tinyspy": "catalog:",
     "typescript": "catalog:",
     "unplugin-swc": "^1.5.9",
-    "vite": "latest",
+    "vite": "8.0.0",
     "vitest": "workspace:*",
     "vitest-sonar-reporter": "catalog:",
     "ws": "catalog:"

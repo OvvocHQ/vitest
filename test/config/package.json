@@ -18,7 +18,7 @@
     "ssr-no-external-dep": "file:./deps/vite-ssr-resolve/ssr-no-external-dep",
     "test-dep-conditions": "file:./deps/test-dep-conditions",
     "tinyexec": "^1.0.2",
-    "vite": "latest",
+    "vite": "8.0.0",
     "vitest": "workspace:*"
   }
 }
